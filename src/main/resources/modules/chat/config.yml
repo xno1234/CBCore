@@ -1,0 +1,29 @@
+enabled: true
+
+format: "%luckperms_prefix%%player_name% &r&8» &7{message}"
+first-join-message: "&#36B577DEINSERVER.NET &r&8» &#36B577{player} &7hat den Server zum &#36B577ersten &7mal betreten. Willkommen!"
+join-message: "&#36B577DEINSERVER.NET &r&8» &8[&#36B577+&8] &7{player}"
+quit-message: "&#36B577DEINSERVER.NET &r&8» &8[&#36B577-&8] &7{player}"
+
+anti-spam:
+  enabled: true
+  cooldown-seconds: 3
+  bypass-permission: "cbcore.chat.bypassspam"
+
+filter:
+  enabled: true
+  bypass-permission: "cbcore.chat.filter.bypass"
+  notify-permission: "cbcore.chat.filter.notify"
+  blocked-patterns:
+    - "(?<=\\w)\\."
+    - "Nigger"
+    - "Hurensohn"
+    - "Bastard"
+    - "Nigga"
+    - "Niger"
+    - "Niga"
+    - "Hs"
+    - "Scheiß Server"
+    - "€"
+    - "Pisser"
+    - "Hs"

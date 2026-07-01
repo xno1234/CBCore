@@ -1,0 +1,10 @@
+enabled: true
+# Zenter-width in Pixeln – die MOTD-Textbreite im Server-List-Ping.
+# Wenn die 1. Zeile nicht mittig ist, diesen Wert anpassen.
+# Startwert 265 für Paper 1.21.x. Niedriger = Text rückt nach links,
+# höher = Text rückt nach rechts.
+# Tipp: Im Console-Log werden die Pixelbreiten der Lines ausgegeben.
+center-width: 280
+lines:
+  - "&#36B577&lᴢᴇʀᴏxᴍᴄ ɴᴇᴛᴡᴏʀᴋ &8| &#174FA7&l1&#1365B4&l.&#0F7CC0&l2&#0C92CD&l1&#08A8DA&l.&#04BFE6&l4&#00D5F3&l+"
+  - "&7Join unserem &#36B577/ᴅɪsᴄᴏʀᴅ"

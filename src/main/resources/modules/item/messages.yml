@@ -1,0 +1,11 @@
+prefix: "&#36B577&lɪᴛᴇᴍ &r&8» &r"
+
+no-permission: "&cDazu hast du keine Rechte!"
+no-console: "&cDiesen Befehl können nur Spieler ausführen!"
+given: "&7Du hast dir &#36B577{item} &7gegeben."
+given-other: "&7Du hast &#36B577{player} &7das Item &#36B577{item} &7gegeben."
+received: "&7Du hast &#36B577{item} &7erhalten."
+no-item: "&cDas Item &#36B577{item} &cexistiert nicht!"
+usage: "&7Nutze: &#36B577/item <Item> [Amount]"
+usage-other: "&7Nutze: &#36B577/item <Spieler> <Item> [Amount]"
+invalid-number: "&cBitte gib eine gültige Zahl an."

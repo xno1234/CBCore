@@ -1,0 +1,40 @@
+config-version: 1
+enabled: true
+
+header-footer:
+  enabled: true
+  update-interval: 20
+  text-shadow: true
+  designs:
+
+    world-test:
+      display-condition: "%world%=test"
+      header:
+        - "Test header in world 'test'"
+      footer:
+        - "Test footer in world 'test'"
+
+    default:
+      header:
+        - ""
+        - ""
+        - "&#36B577&lᴅᴇɪɴsᴇʀᴠᴇʀ.ɴᴇᴛ ɴᴇᴛᴡᴏʀᴋ"
+        - "&#2AA477sᴇʀᴠᴇʀ ᴅᴇʀ ᴢᴜᴋᴜɴғᴛ"
+        - ""
+        - "&7Spieler Online &8» &#1784A7%server_online%&8/&#1784A7150"
+        - ""
+      footer:
+        - ""
+        - "&7Discord &8» &#36B577/ᴅɪsᴄᴏʀᴅ"
+        - "&7Website &8» &#36B577/ᴡᴇʙsɪᴛᴇ"
+        - ""
+
+tab-list:
+  enabled: true
+  text-shadow: false
+  format: "%luckperms_prefix%%player_name%"
+  sorting:
+    # groups = Reihenfolge aus groups-weight (links = oben, rechts = unten)
+    # luckperms = Sortierung nach LuckPerms-Gruppengewicht
+    mode: groups
+    groups-weight: owner,co-owner,admin,dev,mod+,mod,sup+,sup,builder,creator,zerox,supreme,super,vip,default

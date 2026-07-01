@@ -1,0 +1,3 @@
+enabled: true
+cooldown: 30
+tpa-timeout: 60

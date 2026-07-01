@@ -1,0 +1,52 @@
+prefix: "&#36B577&lsᴛʀᴇᴀᴍ &r&8» "
+
+no-permission: "%prefix%&cDazu hast du keine Rechte!"
+console-usage: "%prefix%&cDiesen Befehl können nur Spieler ausführen!"
+player-not-found: "%prefix%&cDer Spieler &#36B577%player% &cwurde nicht gefunden!"
+
+# Platform display names (fully customizable)
+platforms:
+  youtube:
+    display: "&cYouTube"
+  tiktok:
+    display: "&bTikTok"
+  twitch:
+    display: "&5Twitch"
+
+# /setlink
+not-a-streamer: "%prefix%&7Du bist nicht als &#36B577Creator &7anerkannt!"
+usage-setlink: "%prefix%&7Nutze: &#36B577/setlink <url>"
+invalid-link: "%prefix%&cDieser Link ist ungültig! Es sind nur &cYouTube&7, &5Twitch &7& &bTikTok &7erlaubt!"
+link-set: "%prefix%&7Dein Stream-Link &8[&#36B577%platform%&r&8] &7wurde gespeichert!"
+current-link: "%prefix%&7Dein aktueller Link: %link%"
+
+# /live /setlive
+no-link: "%prefix%&cDu hast noch keinen Link gesetzt! &7Nutze: &#36B577/setlink <url>"
+live-enabled: "%prefix%&7Du wurdest als Live auf &#36B577%platform% &7markiert!"
+live-disabled: "%prefix%&7Du bist nun nichtmehr &#36B577Live&7!"
+
+# Broadcast when someone goes live
+# Use MiniMessage tags for click/hover:
+# <click:open_url:'URL'><hover:show_text:'TOOLTIP'>TEXT</click>
+# Placeholders: %player%, %platform%, %link%
+stream-message:
+  - "%prefix%&8&m------------------------------"
+  - "%prefix%&8┃ &#36B577%player% &7ist jetzt Live auf <click:open_url:'%link%'><hover:show_text:'<gray>%link%</gray>'><underlined>%platform%<reset> &7!"
+  - "%prefix%&8┃ &7Kommt rein und habt fun!"
+  - "%prefix%&8&m------------------------------"
+
+# /streamadmin
+usage-streamadmin: "%prefix%&7Nutze: &#36B577/streamadmin <add|remove|list> [spieler]"
+already-streamer: "%prefix%&7Der Spieler &#36B577%player% &7ist bereits ein Streamer!"
+streamer-added: "%prefix%&7Der Spieler &#36B577%player% &7wurde als Streamer hinzugefügt!"
+streamer-removed: "%prefix%&7Der Spieler &#36B577%player% &7wurde als Streamer entfernt!"
+no-streamers: "%prefix%&7Es sind keine Streamer eingetragen."
+streamer-list-header: "%prefix%&7Streamer-Liste:"
+streamer-list-entry: "&8┃ %player% &7- %status%"
+status-live: "&a● Live"
+status-offline: "&c● Offline"
+
+# /streams
+no-live: "%prefix%&7Aktuell ist keiner Live!"
+live-header: "%prefix%&7Aktuell Live:"
+live-entry: "&8┃ &a● &#36B577%player% &7- &#36B577%platform%"

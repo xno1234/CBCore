@@ -1,0 +1,662 @@
+name: CBCore
+version: 1.0.0
+main: de.cbnetwork.cbcore.CBCore
+api-version: '1.21'
+authors:
+  - _xno
+softdepend:
+  - PlaceholderAPI
+  - LuckPerms
+  - Vault
+website: https://www.DEINSERVER.NET
+description: Ein CityBuild Core Plugin mit vielen nicen Commands & Funktionen. Entwickelt von _xno für DEINSERVER.NET.
+commands:
+  cbcore:
+    description: Main plugin command
+    usage: /<command> [reload|info]
+    aliases:
+      - cb
+  gamemode:
+    description: Change your game mode
+    usage: /<command> <creative|survival|spectator|adventure> [player]
+    aliases:
+      - gm
+    permission: cbcore.gamemode
+  gmc:
+    description: Switch to creative mode
+    usage: /<command> [player]
+    permission: cbcore.gamemode.creative
+  gms:
+    description: Switch to survival mode
+    usage: /<command> [player]
+    permission: cbcore.gamemode.survival
+  gmsp:
+    description: Switch to spectator mode
+    usage: /<command> [player]
+    permission: cbcore.gamemode.spectator
+  gma:
+    description: Switch to adventure mode
+    usage: /<command> [player]
+    permission: cbcore.gamemode.adventure
+  gmspy:
+    description: Toggle gamemode spy
+    usage: /<command>
+    permission: cbcore.gamemode.spy
+  fly:
+    description: Toggle flight mode
+    usage: /<command> [player]
+    permission: cbcore.fly
+  flyspeed:
+    description: Set fly speed
+    usage: /<command> <1-10>
+    permission: cbcore.flyspeed
+  tpa:
+    description: Send a teleport request to a player
+    usage: /<command> <player>
+    permission: cbcore.tpa
+  tpaccept:
+    description: Accept a teleport request
+    usage: /<command> [player]
+    permission: cbcore.tpaccept
+  tpdeny:
+    description: Deny a teleport request
+    usage: /<command> [player]
+    permission: cbcore.tpdeny
+  tpcancel:
+    description: Cancel your outgoing teleport request
+    usage: /<command>
+    permission: cbcore.tpcancel
+  tp:
+    description: Teleport to a player
+    usage: /<command> <player> [target]
+    permission: cbcore.tp
+  discord:
+    description: Zeigt den Discord-Link
+    usage: /<command>
+    permission: cbcore.social
+  tiktok:
+    description: Zeigt den TikTok-Link
+    usage: /<command>
+    permission: cbcore.social
+  youtube:
+    description: Zeigt den YouTube-Link
+    usage: /<command>
+    permission: cbcore.social
+  website:
+    description: Zeigt den Webseiten-Link
+    usage: /<command>
+    permission: cbcore.social
+  forum:
+    description: Zeigt den Forum-Link
+    usage: /<command>
+    permission: cbcore.social
+  twitter:
+    description: Zeigt den Twitter-Link
+    usage: /<command>
+    permission: cbcore.social
+  day:
+    description: Setzt die Zeit auf Tag
+    usage: /<command>
+    permission: cbcore.weather.day
+  night:
+    description: Setzt die Zeit auf Nacht
+    usage: /<command>
+    permission: cbcore.weather.night
+  noon:
+    description: Setzt die Zeit auf Mittag
+    usage: /<command>
+    permission: cbcore.weather.noon
+  midnight:
+    description: Setzt die Zeit auf Mitternacht
+    usage: /<command>
+    permission: cbcore.weather.midnight
+  sun:
+    description: Setzt das Wetter auf klar
+    usage: /<command>
+    permission: cbcore.weather.sun
+  rain:
+    description: Setzt das Wetter auf Regen
+    usage: /<command>
+    permission: cbcore.weather.rain
+  storm:
+    description: Setzt das Wetter auf Gewitter
+    usage: /<command>
+    permission: cbcore.weather.storm
+  feed:
+    description: Sättigt dich oder einen anderen Spieler
+    usage: /<command> [player]
+    permission: cbcore.feed
+  tphere:
+    description: Teleportiert einen Spieler zu dir
+    usage: /<command> <player>
+    permission: cbcore.tphere
+  tpahere:
+    description: Sende eine Anfrage, damit ein Spieler zu dir kommt
+    usage: /<command> <player>
+    permission: cbcore.tpahere
+  eco:
+    description: Verwalte das Geld von Spielern
+    usage: /<command> <give|set|take> <player> <amount>
+    permission: cbcore.eco
+  pay:
+    description: Sende Geld an einen Spieler
+    usage: /<command> <player> <amount>
+    permission: cbcore.pay
+  msg:
+    description: Sende eine private Nachricht
+    usage: /<command> <player> <message>
+    permission: cbcore.msg
+  reply:
+    description: Antworte auf die letzte Nachricht
+    usage: /<command> <message>
+    permission: cbcore.reply
+  r:
+    description: Antworte auf die letzte Nachricht
+    usage: /<command> <message>
+    permission: cbcore.reply
+  socialspy:
+    description: Belausche private Nachrichten
+    usage: /<command>
+    permission: cbcore.socialspy
+  ban:
+    description: Bannt einen Spieler permanent
+    usage: /<command> <player> <grund>
+    permission: cbcore.ban
+  tempban:
+    description: Bannt einen Spieler temporär
+    usage: /<command> <player> <zeit> <grund>
+    permission: cbcore.tempban
+  unban:
+    description: Entbannt einen Spieler
+    usage: /<command> <player>
+    permission: cbcore.unban
+  kick:
+    description: Kickt einen Spieler vom Server
+    usage: /<command> <player> <grund>
+    permission: cbcore.kick
+  mute:
+    description: Mutet einen Spieler
+    usage: /<command> <player> <grund>
+    permission: cbcore.mute
+  unmute:
+    description: Entmutet einen Spieler
+    usage: /<command> <player>
+    permission: cbcore.unmute
+  check:
+    description: Überprüft den Status eines Spielers
+    usage: /<command> <player>
+    permission: cbcore.check
+  history:
+    description: Zeigt die Bestrafungshistorie eines Spielers an
+    usage: /<command> <player>
+    permission: cbcore.history
+  spawn:
+    description: Teleportiert dich zum Spawn
+    usage: /<command>
+    permission: cbcore.spawn
+  setspawn:
+    description: Setzt den Spawn
+    usage: /<command>
+    permission: cbcore.setspawn
+  delspawn:
+    description: Löscht den Spawn
+    usage: /<command>
+    permission: cbcore.delspawn
+  warp:
+    description: Teleportiert dich zu einem Warp
+    usage: /<command> <Name>
+    permission: cbcore.warp
+  setwarp:
+    description: Erstelle einen Warp
+    usage: /<command> <Name>
+    permission: cbcore.setwarp
+  delwarp:
+    description: Löscht einen Warp
+    usage: /<command> <Name>
+    permission: cbcore.delwarp
+  warps:
+    description: Zeigt alle Warps an
+    usage: /<command> [Seite]
+    permission: cbcore.warps
+  togglechat:
+    description: De-/Aktiviert den Chat für dich
+    usage: /<command>
+    permission: cbcore.togglechat
+  clearchat:
+    description: Leert den Chat für alle Spieler
+    usage: /<command>
+    permission: cbcore.clearchat
+  slowchat:
+    description: Setzt den Slow-Chat Modus
+    usage: /<command> [Sekunden]
+    permission: cbcore.slowchat
+  commandspy:
+    description: Belausche die Befehle anderer Spieler
+    usage: /<command>
+    aliases:
+      - cmdspy
+    permission: cbcore.commandspy
+  sign:
+    description: Signiere dein Item
+    usage: /<command> <text>
+    aliases:
+      - sign
+    permission: cbcore.sign
+  rename:
+    description: Benenne dein Item um
+    usage: /<command> <name>
+    permission: cbcore.rename
+  lore:
+    description: Verwalte die Lore deines Items
+    usage: /<command> <add|remove|clear> [Zeile|Text]
+    permission: cbcore.lore
+  item:
+    description: Gib dir ein beliebiges Item
+    usage: /<command> <item> [amount]
+    aliases:
+      - i
+    permission: cbcore.item
+  wartung:
+    description: Aktiviere/Deaktiviere den Wartungsmodus
+    usage: /<command> <an|aus>
+    permission: cbcore.maintenance
+  home:
+    description: Teleportiere dich zu deinem Home
+    usage: /<command> <Name>
+    permission: cbcore.home
+  sethome:
+    description: Setze ein Home
+    usage: /<command> <Name>
+    permission: cbcore.sethome
+  delhome:
+    description: Lösche ein Home
+    usage: /<command> <Name>
+    permission: cbcore.delhome
+  homes:
+    description: Zeigt alle deine Homes an
+    usage: /<command> [Seite]
+    permission: cbcore.homes
+  announce:
+    description: Sende eine Ankündigung an alle Spieler
+    usage: /<command> <Nachricht>
+    aliases:
+      - broadcast
+    permission: cbcore.announce
+  rtp:
+    description: Teleportiert dich zufällig in der Welt
+    usage: /<command> [welt]
+    permission: cbcore.rtp
+  help:
+    description: Zeigt das Help-Buch mit allen Befehlen
+    usage: /<command>
+    permission: cbcore.help
+  vanish:
+    description: Macht dich unsichtbar für andere Spieler
+    usage: /<command>
+    aliases:
+      - v
+    permission: cbcore.vanish
+  ec:
+    description: Öffnet deine private Enderkiste
+    usage: /<command>
+    permission: cbcore.enderchest
+  invsee:
+    description: Sieh dir das Inventar eines Spielers an
+    usage: /<command> <Spieler>
+    permission: cbcore.invsee
+  juwelen:
+    description: Zeigt deine Juwelen an
+    usage: /<command>
+    permission: cbcore.juwelen
+  juwelenadmin:
+    description: Verwalte die Juwelen von Spielern
+    usage: /<command> <give|set|take> <spieler> <menge>
+    aliases:
+      - gems
+      - gemsadmin
+    permission: cbcore.juwelen.admin
+  juwelenshop:
+    description: Öffnet den Juwelen-Shop
+    usage: /<command>
+    permission: cbcore.juwelen
+  status:
+    description: Zeigt den aktuellen Server-Status an
+    usage: /<command>
+    permission: cbcore.status
+  setlink:
+    description: Setzt deinen Stream-Link (erkennt Plattform automatisch)
+    usage: /<command> <url>
+    aliases:
+      - setstream
+    permission: cbcore.stream
+  live:
+    description: Markiert dich als Live und sendet eine Broadcast-Nachricht
+    usage: /<command>
+    aliases:
+      - setlive
+    permission: cbcore.stream
+  streamadmin:
+    description: Verwaltet die Streamer-Liste
+    usage: /<command> <add|remove|list> [spieler]
+    permission: cbcore.stream.admin
+  streams:
+    description: Zeigt alle Live-Streamer an
+    usage: /<command>
+    permission: cbcore.streams
+
+permissions:
+  cbcore.reload:
+    description: Erlaubt das Reloaden des Plugins
+    default: op
+
+  cbcore.help:
+    description: Erlaubt den /help Befehl
+    default: true
+  cbcore.status:
+    description: Erlaubt den /status Befehl
+    default: true
+
+  cbcore.gamemode:
+    description: Erlaubt den /gamemode Befehl
+    default: op
+    children:
+      cbcore.gamemode.creative: true
+      cbcore.gamemode.survival: true
+      cbcore.gamemode.spectator: true
+      cbcore.gamemode.adventure: true
+      cbcore.gamemode.others: true
+  cbcore.gamemode.creative:
+    description: Erlaubt den /gmc Befehl
+    default: op
+  cbcore.gamemode.survival:
+    description: Erlaubt den /gms Befehl
+    default: op
+  cbcore.gamemode.spectator:
+    description: Erlaubt den /gmsp Befehl
+    default: op
+  cbcore.gamemode.adventure:
+    description: Erlaubt den /gma Befehl
+    default: op
+  cbcore.gamemode.spy:
+    description: Erlaubt den /gmspy Befehl
+    default: op
+  cbcore.gamemode.others:
+    description: Erlaubt das Ändern des Gamemodes anderer Spieler
+    default: op
+
+  cbcore.fly:
+    description: Erlaubt den /fly Befehl
+    default: op
+    children:
+      cbcore.fly.others: true
+  cbcore.fly.others:
+    description: Erlaubt das Ändern des Flugmodus anderer Spieler
+    default: op
+  cbcore.flyspeed:
+    description: Erlaubt den /flyspeed Befehl
+    default: op
+
+  cbcore.tpa:
+    description: Erlaubt den /tpa Befehl
+    default: true
+  cbcore.tpaccept:
+    description: Erlaubt den /tpaccept Befehl
+    default: true
+  cbcore.tpdeny:
+    description: Erlaubt den /tpdeny Befehl
+    default: true
+  cbcore.tpcancel:
+    description: Erlaubt den /tpcancel Befehl
+    default: true
+  cbcore.tpahere:
+    description: Erlaubt den /tpahere Befehl
+    default: true
+  cbcore.tp:
+    description: Erlaubt den /tp Befehl
+    default: op
+    children:
+      cbcore.tp.others: true
+  cbcore.tp.others:
+    description: Erlaubt das Teleportieren anderer Spieler
+    default: op
+  cbcore.tphere:
+    description: Erlaubt den /tphere Befehl
+    default: op
+
+  cbcore.social:
+    description: Erlaubt Social-Media Befehle (/discord, /tiktok, etc.)
+    default: true
+
+  cbcore.weather:
+    description: Erlaubt Wetter-/Zeit-Befehle
+    default: op
+    children:
+      cbcore.weather.day: true
+      cbcore.weather.night: true
+      cbcore.weather.noon: true
+      cbcore.weather.midnight: true
+      cbcore.weather.sun: true
+      cbcore.weather.rain: true
+      cbcore.weather.storm: true
+  cbcore.weather.day:
+    description: Erlaubt den /day Befehl
+    default: op
+  cbcore.weather.night:
+    description: Erlaubt den /night Befehl
+    default: op
+  cbcore.weather.noon:
+    description: Erlaubt den /noon Befehl
+    default: op
+  cbcore.weather.midnight:
+    description: Erlaubt den /midnight Befehl
+    default: op
+  cbcore.weather.sun:
+    description: Erlaubt den /sun Befehl
+    default: op
+  cbcore.weather.rain:
+    description: Erlaubt den /rain Befehl
+    default: op
+  cbcore.weather.storm:
+    description: Erlaubt den /storm Befehl
+    default: op
+
+  cbcore.feed:
+    description: Erlaubt den /feed Befehl
+    default: op
+    children:
+      cbcore.feed.others: true
+  cbcore.feed.others:
+    description: Erlaubt das Füttern anderer Spieler
+    default: op
+  cbcore.heal:
+    description: Erlaubt den /heal Befehl
+    default: op
+    children:
+      cbcore.heal.others: true
+  cbcore.heal.others:
+    description: Erlaubt das Heilen anderer Spieler
+    default: op
+
+  cbcore.eco:
+    description: Erlaubt den /eco Befehl
+    default: op
+  cbcore.pay:
+    description: Erlaubt den /pay Befehl
+    default: true
+
+  cbcore.msg:
+    description: Erlaubt den /msg Befehl
+    default: true
+  cbcore.reply:
+    description: Erlaubt den /reply Befehl
+    default: true
+  cbcore.socialspy:
+    description: Erlaubt den /socialspy Befehl
+    default: op
+
+  cbcore.ban:
+    description: Erlaubt den /ban Befehl
+    default: op
+    children:
+      cbcore.unban: true
+      cbcore.tempban: true
+      cbcore.kick: true
+  cbcore.tempban:
+    description: Erlaubt den /tempban Befehl
+    default: op
+  cbcore.unban:
+    description: Erlaubt den /unban Befehl
+    default: op
+  cbcore.kick:
+    description: Erlaubt den /kick Befehl
+    default: op
+  cbcore.mute:
+    description: Erlaubt den /mute Befehl
+    default: op
+    children:
+      cbcore.unmute: true
+  cbcore.unmute:
+    description: Erlaubt den /unmute Befehl
+    default: op
+  cbcore.check:
+    description: Erlaubt den /check Befehl
+    default: op
+  cbcore.history:
+    description: Erlaubt den /history Befehl
+    default: op
+
+  cbcore.spawn:
+    description: Erlaubt den /spawn Befehl
+    default: true
+  cbcore.setspawn:
+    description: Erlaubt den /setspawn Befehl
+    default: op
+  cbcore.delspawn:
+    description: Erlaubt den /delspawn Befehl
+    default: op
+
+  cbcore.warp:
+    description: Erlaubt den /warp Befehl
+    default: true
+  cbcore.setwarp:
+    description: Erlaubt den /setwarp Befehl
+    default: op
+  cbcore.delwarp:
+    description: Erlaubt den /delwarp Befehl
+    default: op
+  cbcore.warps:
+    description: Erlaubt den /warps Befehl
+    default: true
+
+  cbcore.togglechat:
+    description: Erlaubt den /togglechat Befehl
+    default: true
+  cbcore.clearchat:
+    description: Erlaubt den /clearchat Befehl
+    default: op
+  cbcore.slowchat:
+    description: Erlaubt den /slowchat Befehl
+    default: op
+  cbcore.commandspy:
+    description: Erlaubt den /commandspy Befehl
+    default: op
+  cbcore.chat.bypassspam:
+    description: Umgeht den Anti-Spam
+    default: op
+  cbcore.chat.filter.bypass:
+    description: Umgeht den Chat-Filter
+    default: op
+  cbcore.chat.filter.notify:
+    description: Sieht gefilterte Nachrichten im Chat
+    default: op
+
+  cbcore.sign:
+    description: Erlaubt den /sign Befehl
+    default: op
+  cbcore.rename:
+    description: Erlaubt den /rename Befehl
+    default: op
+  cbcore.lore:
+    description: Erlaubt den /lore Befehl
+    default: op
+  cbcore.item:
+    description: Erlaubt den /item Befehl
+    default: op
+    children:
+      cbcore.item.others: true
+  cbcore.item.others:
+    description: Erlaubt das Geben von Items an andere Spieler
+    default: op
+
+  cbcore.maintenance:
+    description: Erlaubt den /wartung Befehl
+    default: op
+    children:
+      cbcore.maintenance.bypass: true
+  cbcore.maintenance.bypass:
+    description: Erlaubt das Betreten des Servers im Wartungsmodus
+    default: op
+
+  cbcore.home:
+    description: Erlaubt den /home Befehl
+    default: true
+  cbcore.sethome:
+    description: Erlaubt den /sethome Befehl
+    default: true
+  cbcore.delhome:
+    description: Erlaubt den /delhome Befehl
+    default: true
+  cbcore.homes:
+    description: Erlaubt den /homes Befehl
+    default: true
+
+  cbcore.announce:
+    description: Erlaubt den /announce Befehl
+    default: op
+
+  cbcore.rtp:
+    description: Erlaubt den /rtp Befehl
+    default: true
+    children:
+      cbcore.rtp.admin: true
+  cbcore.rtp.admin:
+    description: Erlaubt Admin-Funktionen für /rtp
+    default: op
+
+  cbcore.vanish:
+    description: Erlaubt den /vanish Befehl
+    default: op
+    children:
+      cbcore.vanish.see: true
+  cbcore.vanish.see:
+    description: Erlaubt das Sehen von Spielern im Vanish
+    default: op
+
+  cbcore.enderchest:
+    description: Erlaubt den /ec Befehl
+    default: op
+  cbcore.invsee:
+    description: Erlaubt den /invsee Befehl
+    default: op
+    children:
+      cbcore.invsee.admin: true
+  cbcore.invsee.admin:
+    description: Erlaubt das Bearbeiten von Inventaren anderer Spieler
+    default: op
+
+  cbcore.juwelen:
+    description: Erlaubt den /juwelen Befehl
+    default: true
+  cbcore.juwelen.admin:
+    description: Erlaubt den /juwelenadmin Befehl
+    default: op
+
+  cbcore.stream:
+    description: Erlaubt den /setlive Befehl
+    default: op
+  cbcore.stream.admin:
+    description: Erlaubt den /streamadmin Befehl
+    default: op
+  cbcore.streams:
+    description: Erlaubt den /streams Befehl
+    default: true

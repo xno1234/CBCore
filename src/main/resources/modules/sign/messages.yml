@@ -1,0 +1,40 @@
+# ─────────────────────────────────────────────────────
+# BetterSign by _xno
+# ─────────────────────────────────────────────────────
+
+prefix: "&B&lsɪɢɴsʏsᴛᴇᴍ &r&8» &r"
+
+no-permission: "&cDazu hast du keine Rechte!"
+no-console: "&cDiesen Befehl können nur Spieler ausführen!"
+item-signed: "&7Du hast das &#36B577Item &7unterschrieben."
+item-renamed: "&7Du hast das &#36B577Item &7umbenannt."
+no-item: "&cDu hältst kein Item in der Hand."
+usage-sign: "&7Nutze: &#36B577/sign <Text>"
+usage-sign-remove: "&7Nutze: &#36B577/sign remove"
+usage-rename: "&7Nutze: &#36B577/rename <Name>"
+sign-removed: "&7Die Signatur wurde von deinem &#36B577Item &7entfernt."
+no-sign: "&cAuf diesem Item ist keine Signatur vorhanden."
+reload-success: "&7Alle Konfigurationen wurden neu geladen."
+cooldown: "&7Bitte warte noch {time} &7Sekunden."
+
+help:
+  header: "&#36B577&m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
+  title: "&#36B577sɪɢɴsʏsᴛᴇᴍ ʜɪʟғᴇ"
+  commands:
+    sign: "&7/sign <Text> &8- &#36B577Signiere dein Item"
+    sign-remove: "&7/sign remove &8- &#36B577Entferne die Signatur"
+    rename: "&7/rename <Name> &8- &#36B577Benenne dein Item um"
+    reload: "&7/reloadbettersign &8- &#36B577Lade alle Configs neu"
+  footer: "&#36B577&m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
+
+lore:
+  line2: "&7{text}"
+  line3: "&7Unterschrieben von &#36B577{player} &7am &#36B577{date}&7."
+
+usage-lore: "&7Nutze: &#36B577/lore <add|remove|clear> [Text|Zeile]"
+usage-lore-add: "&7Nutze: &#36B577/lore add <Text>"
+usage-lore-remove: "&7Nutze: &#36B577/lore remove <Zeile>"
+lore-added: "&7Die Lore wurde aktualisiert."
+lore-removed: "&7Zeile {line} &7wurde aus der Lore entfernt."
+lore-cleared: "&7Die Lore wurde geleert."
+lore-invalid-line: "&cUngültige Zeile. Das Item hat nur {max} &cLore-Zeilen."

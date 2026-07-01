@@ -1,0 +1,8 @@
+prefix: "&#36B577&lɪɴᴠᴇɴᴛᴏʀʏ &r&8» "
+no-console: "&cDieser Befehl kann nur von Spielern ausgeführt werden!"
+no-permission: "&cDu hast dafür keine Berechtigung!"
+usage: "&7Nutze: &#36B577/invsee <Spieler>"
+player-not-found: "&7Der Spieler &#36B577{player} &7wurde nicht gefunden!"
+self: "&cDu kannst nicht in dein eigenes Inventar gucken!"
+opened: "&7Du siehst nun das Inventar von &#36B577{player}&7."
+opened-admin: "&7Du siehst nun das Inventar von &#36B577{player}&7."

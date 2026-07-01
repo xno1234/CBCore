@@ -1,0 +1,9 @@
+prefix: "&#36B577&lᴡᴀʀᴛᴜɴɢ &r&8» &r"
+
+no-permission: "&cDazu hast du keine Rechte!"
+no-console: "&cDiesen Befehl können nur Spieler ausführen!"
+enabled: "&7Der &#36B577Wartungsmodus &7wurde &#36B577aktiviert&7."
+disabled: "&7Der &#36B577Wartungsmodus &7wurde &#36B577deaktiviert&7."
+already-enabled: "&cDer Wartungsmodus ist bereits aktiviert!"
+already-disabled: "&cDer Wartungsmodus ist bereits deaktiviert!"
+usage: "&7Nutze: &#36B577/wartung <an|aus>"

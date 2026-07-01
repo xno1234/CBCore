@@ -1,0 +1,12 @@
+enabled: true
+motd:
+  line1: "&#36B577DEINSERVER.NET Network &7| &#FF0000Wartungen"
+  line2: "&#FF0000Unser Server befindet sich in Wartungen!"
+kick-message:
+  - "&#FF0000&l⚠ WARTUNG ⚠"
+  - ""
+  - "&7Der Server ist gerade in Wartungen!"
+  - "&7Wir sind bald wieder für euch da &4❤"
+  - ""
+  - "&7Weitere informationen findest du hier:"
+  - "&#36B577dsc.gg/DEINSERVER"

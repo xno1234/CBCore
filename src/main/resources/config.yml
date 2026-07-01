@@ -1,0 +1,23 @@
+use-global-prefix: false
+prefix: "&#36B577DEINSERVER.NET &8» "
+book-title: "&#36B577DEINSERVER.NET &8| &7Hilfe"
+book-author: "&#36B577DEINSERVER"
+
+database:
+  type: sqlite
+  sqlite:
+    file: database.db
+  mysql:
+    host: localhost
+    port: 3306
+    database: cbcore
+    username: root
+    password: ""
+    pool-size: 10
+
+messages:
+  reload:
+    no-permission: "&cDu hast keine Berechtigung dafür."
+    start: "&7CBCore wird neugeladen."
+    success: "&7CBCore wurde erfolgreich in &#36B577%time%ms &7neugeladen!"
+    error: "&cBeim neuladen des Plugins ist ein Fehler aufgetreten! Checken sie schnell die Konsole!"

@@ -1,0 +1,29 @@
+prefix: "&#36B577&lsᴏᴄɪᴀʟ &r&8» "
+
+no-permission: "&cDu hast dafür keine Berechtigung!"
+console-usage: "&7Nutze: &b/{label}"
+
+discord:
+  text: "<gray>Unserem Discord-Server kannst du <hover><#36B577>hier</hover><gray> beitreten."
+  hover: "<gray>Klicke, um zum Discord-Server zu gelangen"
+  url: "https://dsc.gg/DEINSERVER"
+tiktok:
+  text: "<gray>Unserem TikTok-Profil kannst du <hover><#36B577>hier</hover><gray> folgen."
+  hover: "<gray>Klicke, um zum TikTok-Profil zu gelangen"
+  url: "https://tiktok.com/@DEINSERVER"
+youtube:
+  text: "<gray>Unseren YouTube-Kanal findest du <hover><#36B577>hier</hover><gray>."
+  hover: "<gray>Klicke, um zum YouTube-Kanal zu gelangen"
+  url: "https://youtube.com/@DEINSERVER"
+website:
+  text: "<gray>Unsere Website erreichst du <hover><#36B577>hier</hover><gray>."
+  hover: "<gray>Klicke, um zur Website zu gelangen"
+  url: "https://www.DEINSERVER.NET"
+forum:
+  text: "<gray>Unser Forum findest du <hover><#36B577>hier</hover><gray>."
+  hover: "<gray>Klicke, um zum Forum zu gelangen"
+  url: "https://forum.DEINSERVER.NET"
+twitter:
+  text: "<gray>Unser Twitter-Profil findest du <hover><#36B577>hier</hover><gray>."
+  hover: "<gray>Klicke, um zum Twitter-Profil zu gelangen"
+  url: "https://twitter.com/@DEINSERVER"

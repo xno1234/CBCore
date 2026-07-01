@@ -1,0 +1,36 @@
+enabled: true
+items:
+  - material: DIAMOND_HELMET
+    amount: 1
+    name: "&#36B577&lStarter Helm"
+  - material: DIAMOND_CHESTPLATE
+    amount: 1
+    name: "&#36B577&lStarter Brustpanzer"
+  - material: DIAMOND_LEGGINGS
+    amount: 1
+    name: "&#36B577&lStarter Hose"
+  - material: DIAMOND_BOOTS
+    amount: 1
+    name: "&#36B577&lStarter Schuhe"
+  - material: DIAMOND_AXE
+    amount: 1
+    name: "&#36B577&lStarter Axt"
+  - material: DIAMOND_PICKAXE
+    amount: 1
+    name: "&#36B577&lStarter Spitzhacke"
+  - material: DIAMOND_SHOVEL
+    amount: 1
+    name: "&#36B577&lStarter Schaufel"
+  - material: SHIELD
+    amount: 1
+    name: "&#36B577&lStarter Schild"
+  - material: RED_BED
+    amount: 1
+  - material: OAK_LOG
+    amount: 32
+  - material: COBBLESTONE
+    amount: 64
+  - material: COOKED_BEEF
+    amount: 64
+commands:
+  - "eco give {player} 500"

@@ -1,0 +1,20 @@
+# Prefix ist automatisch vor jeder Nachricht!
+prefix: "&#4794C1&lɢᴀᴍᴇᴍᴏᴅᴇ &r&8» "
+
+no-permission: "&cDu hast dafür keine Berechtigung!"
+no-permission-others: "&cDu hast keine Rechte, um den Spielmodus von anderen zu ändern."
+player-not-found: "&cSpieler &7{player} &cwurde nicht gefunden!"
+console-usage: "&7Nutze: &#36B577/{label} {player}"
+mode-self: "&7Dein Spielmodus wurde auf &#36B577{mode} &7gesetzt."
+mode-target: "&7Dein Spielmodus wurde von &#36B577{sender} &7auf &#36B577{mode} &7gesetzt."
+mode-sender: "&7Der Spielmodus von &#36B577{target} &7wurde auf &#36B577{mode} &7gesetzt."
+spy-console: "&cNur Spieler können diesen Befehl nutzen."
+spy-enable: "&7Gamemode Spy wurde &#36B577aktiviert&7."
+spy-disable: "&7Gamemode Spy wurde &#36B577deaktiviert&7."
+spy-message: "&8[&#36B577GM-Spy&8] &#36B577{sender} &7hat &#36B577{target} &7Spielmodus &7auf &#36B577{mode} &7gesetzt."
+
+modes:
+  creative: "Kreativ"
+  survival: "Überlebensmodus"
+  adventure: "Abenteuer"
+  spectator: "Zuschauer"

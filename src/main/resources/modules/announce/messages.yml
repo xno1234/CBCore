@@ -1,0 +1,12 @@
+prefix: "&#36B577&lᴀɴɴᴏᴜɴᴄᴇ &r&8» &r"
+
+no-permission: "&cDazu hast du keine Rechte!"
+no-console: "&cDiesen Befehl können nur Spieler ausführen!"
+usage: "&7Nutze: &#36B577/announce <Nachricht>"
+broadcasted: "&7Du hast eine &#36B577Ankündigung &7gesendet."
+
+title: "&#36B577ᴢᴇʀᴏxᴍᴄ ɴᴇᴛᴡᴏʀᴋ"
+subtitle: "&7{message}"
+fade-in: 10
+stay: 60
+fade-out: 10

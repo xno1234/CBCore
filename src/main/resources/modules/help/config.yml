@@ -1,0 +1,41 @@
+enabled: true
+title: "&#36B577&lᴢᴇʀᴏxᴍᴄ &8| &7Help"
+author: "&#36B577&lZeroxMC"
+pages:
+  # Seite 1 - Willkommen
+  - - "&f&l✦ &r&#36B577Willkommen auf ZeroxMC &f&l✦"
+    - ""
+    - "&7Willkommen auf &#36B577ZeroxMC!"
+    - "&7Wir sind ein kleiner aber netter"
+    - "&7CityBuild Minecraft Server."
+    - "Wir Bieten regelmäßige Events,"
+    - "eine Website und mehr!"
+    - "joine unserem &#36B577/ᴅɪsᴄᴏʀᴅ &7!"
+  # Seite 2 - Teleport
+  - - "&#36B577&l✦ &#36B577Teleport &8- &7Seite 2/4 &8✦"
+    - ""
+    - "&8┃ &#36B577/tpa <Spieler> &8- &7Sende eine Teleport-Anfrage"
+    - "&8┃ &#36B577/tpaccept [Spieler] &8- &7Akzeptiere eine Teleport-Anfrage"
+    - "&8┃ &#36B577/tpdeny [Spieler] &8- &7Lehne eine Teleport-Anfrage ab"
+    - "&8┃ &#36B577/tpcancel &8- &7Breche deine offene Anfrage ab"
+  # Seite 3 - Navigation & Wirtschaft
+  - - "&#36B577&l✦ &#36B577Navigation & Wirtschaft &8- &7Seite 3/5 &8✦"
+    - ""
+    - "&8┃ &#36B577/spawn &8- &7Teleportiere zum Server-Spawn"
+    - "&8┃ &#36B577/warp <Name> &8- &7Teleportiere zu einem Warp-Punkt"
+    - "&8┃ &#36B577/rtp <Welt> &8- &7Teleportiere an einen zufälligen Ort"
+    - ""
+    - "&8┃ &#36B577/pay <Spieler> <Betrag> &8- &7Sende Geld an einen Spieler"
+  # Seite 4 - Homes
+  - - "&#36B577&l✦ &#36B577Homes &8- &7Seite 4/5 &8✦"
+    - ""
+    - "&8┃ &#36B577/home <Name> &8- &7Teleportiere zu deinem Home"
+    - "&8┃ &#36B577/sethome <Name> &8- &7Setze ein Home an deiner Position"
+    - "&8┃ &#36B577/delhome <Name> &8- &7Lösche ein vorhandenes Home"
+    - "&8┃ &#36B577/homes &8- &7Zeige eine Liste deiner Homes"
+  # Seite 5 - Nachrichten
+  - - "&#36B577&l✦ &#36B577Nachrichten &8- &7Seite 5/5 &8✦"
+    - ""
+    - "&8┃ &#36B577/msg <Spieler> <Text> &8- &7Sende eine private Nachricht"
+    - "&8┃ &#36B577/reply <Text> &8- &7Antworte auf die letzte Nachricht"
+    - "&8┃ &#36B577/r <Text> &8- &7Antworte auf die letzte Nachricht"

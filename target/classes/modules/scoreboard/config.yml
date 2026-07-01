@@ -1,0 +1,26 @@
+## Scoreboard sowie TAB erlauben beide '<shadow:#000000FF' & HEX-Color Codes
+
+enabled: true
+
+# Name der über den Lines über dem Scoreboard steht.
+title: "ᴅᴇɪɴsᴇʀᴠᴇʀ.ɴᴇᴛ ɴᴇᴛᴡᴏʀᴋ"
+
+update-interval: 20
+
+# Placeholder  "%date%"
+date-format: "MMM dd, yyyy"
+
+lines:
+  - ''
+  - ''
+  - ' &8» &#36B577&lOnline'
+  - ' &#1784A7%server_online%&8/&#1784A7150'
+  - ' '
+  - ' &8» &#36B577&lKontostand'
+  - ' &#1784A7%vault_eco_balance_commas%$'
+  - ''
+  - ' &8» &#36B577&lJuwelen'
+  - ' &#1784A7%eco_juwelen%'
+  - ''
+  - ' &7DEINSERVER.NET'
+  - ' &7discord.gg/DEINSERVER'

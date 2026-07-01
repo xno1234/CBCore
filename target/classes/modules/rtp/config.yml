@@ -1,0 +1,24 @@
+enabled: true
+deluxemenu: true
+center:
+  x: 0
+  z: 0
+min-radius: 500
+max-radius: 10000
+cooldown-seconds: 60
+use-worldborder: true
+max-attempts: 20
+worlds:
+  overworld: world
+  nether: world_nether
+  end: world_the_end
+world-settings:
+  world:
+    min-radius: 500
+    max-radius: 10000
+  world_nether:
+    min-radius: 100
+    max-radius: 500
+  world_the_end:
+    min-radius: 1000
+    max-radius: 5000

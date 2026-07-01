@@ -1,0 +1,10 @@
+prefix: "&#36B577&lsᴛᴀᴛᴜs &r&8» "
+
+no-permission: "&cDu hast dafür keine Berechtigung!"
+console-usage: "&7Nutze: &b/{label}"
+
+status-line: "<gray>Server: <#36B577>● Online"
+players-line: "<gray>Spieler: <#36B577>{online}</#36B577><gray>/<#36B577>{max}"
+version-line: "<gray>Version: <white>{version}"
+tps-line: "<gray>TPS (1m/5m/15m): {tps_1m}<gray>/<white>{tps_5m}<gray>/<white>{tps_15m}"
+uptime-line: "<gray>Uptime: <white>{uptime}"

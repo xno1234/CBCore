@@ -1,0 +1,55 @@
+# ─═══════════════════════════════════════════════─
+#   RTP-Menü für DeluxeMenus
+#   Kopiere diesen Abschnitt in deine
+#   plugins/DeluxeMenus/gui_menus.yml
+#
+#   WICHTIG: Passe die Weltnamen in den [player]-Befehlen
+#   an deine Server-Welten an (siehe worlds in config.yml)!
+# ─═══════════════════════════════════════════════─
+
+rtp:
+  menu_title: '&8├ &#36B577&lRTP &8» &7Wähle eine Welt'
+  open_command: []
+  size: 27
+  items:
+    'bg':
+      material: GRAY_STAINED_GLASS_PANE
+      display_name: ' '
+      slots:
+        - '0-26'
+    '11':
+      material: GRASS_BLOCK
+      display_name: '&#36B577&lOberwelt'
+      lore:
+        - ''
+        - '&aKlicke zum Teleportieren'
+        - ''
+        - '&7Radius: &#36B577500 &7- &#36B57710000'
+      left_click_commands:
+        - '[player] rtp world'
+      right_click_commands:
+        - '[player] rtp world'
+    '13':
+      material: NETHERRACK
+      display_name: '&#36B577&lNether'
+      lore:
+        - ''
+        - '&aKlicke zum Teleportieren'
+        - ''
+        - '&7Radius: &#36B577100 &7- &#36B577500'
+      left_click_commands:
+        - '[player] rtp world_nether'
+      right_click_commands:
+        - '[player] rtp world_nether'
+    '15':
+      material: END_STONE
+      display_name: '&#36B577&lEnd'
+      lore:
+        - ''
+        - '&aKlicke zum Teleportieren'
+        - ''
+        - '&7Radius: &#36B5771000 &7- &#36B5775000'
+      left_click_commands:
+        - '[player] rtp world_the_end'
+      right_click_commands:
+        - '[player] rtp world_the_end'
